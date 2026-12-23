@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Jona Fels – Portfolio</title>
+<meta name="description" content="Systeme und Webseiten, die Jona Fels gebaut hat: Buchung, Zahlung, Rechnung, Analyse.">
+<meta property="og:title" content="Jona Fels – Portfolio"><meta property="og:description" content="Systeme und Webseiten, die im Alltag laufen.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%231240e0'/%3E%3Ccircle cx='16' cy='16' r='7' fill='%23ffd23e' stroke='white' stroke-width='3'/%3E%3C/svg%3E">
+<meta name="robots" content="noindex, nofollow">
+<style>
+@font-face{font-family:"Space Grotesk";src:url(space-grotesk.woff2) format("woff2");font-weight:300 700;font-display:swap}
+@font-face{font-family:Inter;src:url(inter.woff2) format("woff2");font-weight:100 900;font-display:swap}
+:root{color-scheme:light dark;--bg:light-dark(#fff,#0a0d18);--ink:light-dark(#10131f,#eef1fb);--soft:light-dark(#4a5068,#b3bad2);--zone:light-dark(#eef2ff,#141a30);--line:light-dark(#c9d3f5,#2b3558);--blue:#1240e0;--link:light-dark(#1240e0,#8fa8ff);--sig:#ffd23e}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*,*::before,*::after{box-sizing:border-box}*{min-width:0}html{scroll-padding-top:16px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Space Grotesk",Inter,sans-serif;font-weight:600;line-height:1.1;margin:0;text-wrap:balance}
+h2{font-size:clamp(27px,3.6vw,38px)}h3{font-size:20px}p{margin:.7em 0 0;max-width:62ch}
+a{color:var(--link)}img{max-width:100%;display:block}
+.band{padding:clamp(36px,5vw,72px) max(5vw,16px)}.in{max-width:1160px;margin:auto}
+.duo{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:clamp(24px,4vw,56px);align-items:center}
+.zone{background:var(--zone)}.tech{color:var(--soft);font-size:15px}
+@media(max-width:760px){.duo{grid-template-columns:minmax(0,1fr)}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style></head><body>
+<style>
+.top{background:var(--blue);color:#fff;padding-bottom:clamp(28px,4vw,48px)}.top a{color:#fff}
+nav{display:flex;flex-wrap:wrap;gap:6px 22px;justify-content:space-between;align-items:center;margin-bottom:clamp(28px,4vw,52px)}nav b{font-family:"Space Grotesk",Inter,sans-serif}nav div{display:flex;flex-wrap:wrap;gap:4px 20px}nav a{padding:10px 0;text-underline-offset:4px}
+.top h1{font-size:clamp(33px,5.2vw,52px);max-width:17ch}.top p{font-size:clamp(17px,1.7vw,19px);max-width:56ch}
+.plan{list-style:none;margin:clamp(32px,4vw,52px) 0 0;padding:0;display:grid;grid-template-columns:repeat(5,minmax(0,1fr))}
+.plan li{position:relative;padding:40px 14px 0 0}.plan li::before{content:"";position:absolute;top:11px;left:0;right:0;height:6px;background:#fff}.plan li:last-child::before{right:auto;width:12px}
+.plan li::after{content:"";position:absolute;top:0;left:0;width:28px;height:28px;border-radius:50%;background:var(--blue);border:6px solid #fff}.plan .auto::after{background:var(--sig)}
+.plan b{display:block;font-family:"Space Grotesk",Inter,sans-serif;font-size:18px;line-height:1.2}.plan span{font-size:15px;line-height:1.45;display:block;margin-top:5px}
+.key{font-size:14.5px!important;margin-top:24px!important}.key i{display:inline-block;width:14px;height:14px;border-radius:50%;background:var(--sig);border:3px solid #fff;vertical-align:-2px;margin-right:7px}
+@media(max-width:760px){.plan{grid-template-columns:minmax(0,1fr)}.plan li{padding:0 0 22px 46px}.plan li::before{top:0;bottom:0;left:11px;right:auto;width:6px;height:auto}.plan li:last-child::before{display:none}}
+</style>
+<header class="band top"><div class="in">
+<nav><b>Jona Fels</b><div><a href="#projekte">Projekte</a><a href="#technik">Technik</a><a href="#ueber">Über mich</a><a href="#kontakt">Kontakt</a></div></nav>
+<h1>Ich baue Abläufe, die Menschen Arbeit abnehmen</h1>
+<p>Für meine eigene Praxis in Freiburg habe ich gebaut, was mir im Alltag gefehlt hat: Buchung, Zahlung, Erinnerung, Rechnung. So läuft eine Anmeldung heute durch.</p>
+<ol class="plan"><li><b>Anmeldung</b><span>Termin und Platz online wählen, freie Plätze werden gleich angezeigt</span></li><li class="auto"><b>Bestätigung</b><span>Mail mit Termin, Anfahrt und Zahlungslink</span></li><li class="auto"><b>Zahlung</b><span>Eingang wird erkannt, der Platz ist fest</span></li><li class="auto"><b>Erinnerung</b><span>Am Tag vorher, bei Bedarf auch zur Zahlung</span></li><li class="auto"><b>Danke</b><span>Nachricht am Tag nach dem Termin</span></li></ol>
+<p class="key"><i></i>Läuft ohne mein Zutun</p>
+</div></header>
+<main id="projekte">
+<style>.shot{border:1px solid var(--line);border-radius:6px;overflow:hidden}.shot img{width:100%}ul.f{padding-left:1.1em;margin:.9em 0 0}ul.f li{margin:.3em 0}figure{margin:0}figcaption{font-size:14px;color:var(--soft);margin-top:8px}</style>
+<section class="band"><div class="in duo"><div><h2>Buchungssystem für Gruppenseminare</h2>
+<p>Seminare mit zwei Teilnahmearten, begrenzten Plätzen und Frühbucherpreis. Das hält kein Kalender-Tool von der Stange sauber auseinander.</p>
+<ul class="f"><li>Plätze werden je Teilnahmeart gezählt</li><li>Bei einer Absage sehe ich sofort, wer auf der Warteliste steht</li><li>Termine und Anmeldungen verwalte ich in einem eigenen Adminbereich</li><li>Geht eine Mail nicht raus, bekomme ich eine Warnung</li></ul>
+<p class="tech">React, TypeScript, Supabase, Stripe, Resend</p><p><a href="https://fels-familienstellen.de">fels-familienstellen.de ansehen</a></p></div>
+<figure><div class="shot"><img src="buchung.jpg" alt="Terminübersicht mit drei Seminartagen, freien Plätzen, Preisen und Buchungsknöpfen"></div><figcaption>Öffentliche Terminseite, Dezember 2026</figcaption></figure></div></section>
+<style>.tb{width:100%;border-collapse:collapse;margin-top:26px}.tb th,.tb td{text-align:left;vertical-align:top;padding:14px 18px 14px 0;border-top:1px solid var(--line)}.tb th{width:36%;font-weight:600}.tb thead th{border:0;font-size:14.5px;color:var(--soft);padding-bottom:8px}
+.code{background:#0a0d18;color:#e6ebff;border-radius:6px;padding:20px;overflow-x:auto;font:13px/1.65 ui-monospace,Menlo,Consolas,monospace;margin:0;border:1px solid var(--line)}.code i{color:#9fb0e6;font-style:normal}.below{margin-top:36px;align-items:start}
+@media(max-width:620px){.tb thead{display:none}.tb tr,.tb th,.tb td{display:block;width:auto}.tb td{border:0;padding:0 0 16px}.tb th{padding-bottom:4px}}</style>
+<section class="band zone" id="technik"><div class="in"><h2>Was beim Bezahlen schiefgehen kann</h2>
+<p>Eine Buchung anzunehmen ist einfach. Die Arbeit steckt in den Fällen, die selten vorkommen und dann Geld oder Vertrauen kosten.</p>
+<table class="tb"><thead><tr><th>Fall</th><th>So geht das System damit um</th></tr></thead><tbody>
+<tr><th>Jemand fälscht eine Zahlungsmeldung</th><td>Jede Meldung wird per HMAC-Signatur geprüft. Was älter als fünf Minuten ist, wird abgelehnt.</td></tr>
+<tr><th>Lastschrift ist beauftragt, das Geld aber noch nicht da</th><td>Der Platz gilt erst als bezahlt, wenn Stripe den Eingang bestätigt.</td></tr>
+<tr><th>Bezahlt wird mit einer anderen E-Mail-Adresse</th><td>Die Buchungsnummer steckt im Zahlungslink. Nur ohne sie wird über die Adresse gesucht. Passt nichts, bekomme ich eine Meldung.</td></tr>
+<tr><th>Jemand bezahlt zweimal</th><td>Das System erkennt die bezahlte Buchung und meldet sie mir zur Rückerstattung.</td></tr>
+<tr><th>Jemand sagt ab und bezahlt danach</th><td>Der Platz wird nicht bestätigt. Ich bekomme eine Meldung und kann das Geld zurückgeben.</td></tr>
+<tr><th>Die Bestätigungsmail schlägt fehl</th><td>Die Anmeldung bleibt gespeichert, und ich erfahre sofort, wem ich schreiben muss.</td></tr>
+</tbody></table>
+<div class="duo below"><pre class="code" tabindex="0"><i>// Lastschrift: Geld noch nicht da (gekürzt)</i>
+if (event.type === "checkout.session.completed"
+    &amp;&amp; obj["payment_status"] === "unpaid") {
+  return json({ ok: true, pending: true });
+}</pre><div><h3>Aufbau</h3><p>Die Oberfläche ist mit React und TypeScript gebaut. Daten liegen in Postgres bei Supabase, die Abläufe laufen als Edge Functions auf Deno. Stripe meldet Zahlungen per Webhook, Resend verschickt die Mails.</p>
+<p>Den Zahlungsabgleich gibt es als eigenes Projekt mit automatischen Tests: <a href="https://github.com/JonaFels/stripe-zahlungsabgleich">Code auf GitHub ansehen</a>. Das ganze Buchungssystem zeige ich gern im Gespräch.</p></div></div></div></section>
+<style>.flow{display:grid;gap:10px}.flow div{background:var(--zone);border:1px solid var(--line);border-radius:6px;padding:14px 18px}.flow b{font-family:"Space Grotesk",Inter,sans-serif;display:block}.flow span{color:var(--soft);font-size:15px}</style>
+<section class="band"><div class="in duo"><div class="flow"><div><b>Zahlung geht ein</b><span>Stripe meldet Betrag und Zweck</span></div><div><b>Rechnung entsteht</b><span>Vorlage wird gefüllt, Nummer fortlaufend vergeben</span></div><div><b>Ablage und Liste</b><span>PDF im richtigen Ordner, Eintrag in der Rechnungsliste</span></div></div>
+<div><h2>Rechnungen, die sich selbst schreiben</h2><p>Das eingebaute Rechnungsmodul des Zahlungsanbieters kostet pro Rechnung. Also habe ich den Ablauf selbst gebaut. Seit Dezember 2026 läuft er für Online-Zahlungen aus Einzelterminen und Seminaren.</p><p class="tech">Make, Stripe, Google Drive</p></div></div></section>
+<style>.src{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:1px;background:var(--line);border:1px solid var(--line);margin-top:28px}.src div{background:var(--bg);padding:18px}.src p{font-size:15.5px;margin-top:6px}@media(max-width:900px){.src{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:480px){.src{grid-template-columns:minmax(0,1fr)}}</style>
+<section class="band zone"><div class="in"><h2>Analyse-Tool für Praxis-Webseiten</h2><p>Ein Prototyp: Beruf und Stadt eingeben, und das Tool zeigt, welche Praxis-Webseiten Hilfe brauchen und warum.</p>
+<div class="src"><div><h3>Finden</h3><p>Sucht passende Praxen über die Google-Suche.</p></div><div><h3>Messen</h3><p>Prüft Ladezeit, Technik und Sichtbarkeit.</p></div><div><h3>Bewerten</h3><p>Ein Sprachmodell beurteilt Klarheit und Vertrauen.</p></div><div><h3>Handeln</h3><p>Übersicht nach Dringlichkeit, dazu ein Entwurf fürs Anschreiben.</p></div></div>
+<p class="tech">React, Supabase, Google PageSpeed, Google Places, OpenAI, Gemini</p></div></section>
+<section class="band"><div class="in duo"><div><h2>Praxis-Webseite in zwei Sprachen</h2><p>Deutsch und Englisch, mit Blog und eigenem Verwaltungsbereich. Die Seiten werden fertig ausgeliefert, damit Suchmaschinen sie lesen können. Statistik läuft erst nach Zustimmung.</p><p class="tech">React, TypeScript, Cloudflare</p><p><a href="https://fels-coach.de">fels-coach.de ansehen</a></p></div><div class="shot"><img src="coach.jpg" alt="Startseite von fels-coach.de mit Praxisraum, Überschrift und Porträt"></div></div></section>
+</main>
+<style>.me{display:grid;grid-template-columns:minmax(0,260px) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:start}.me img{border-radius:6px;width:100%}@media(max-width:620px){.me{grid-template-columns:minmax(0,1fr)}.me img{max-width:220px}}.end{background:var(--blue);color:#fff}.end a{color:#fff;font-size:clamp(20px,3vw,28px);font-family:"Space Grotesk",Inter,sans-serif;overflow-wrap:anywhere}</style>
+<section class="band zone" id="ueber"><div class="in me"><img src="portrait.jpg" alt="Jona Fels"><div><h2>Erst zuhören, dann bauen</h2><p>Ich bin gelernter Mechatroniker und kenne Technik, die jeden Tag funktionieren muss. Daneben begleite ich Menschen in Aufstellungen und habe über ein Jahr Nachhilfe gegeben.</p><p>Aus beidem kommt meine Art zu arbeiten: Ich schaue erst, wie jemand wirklich arbeitet. Und ich erkläre das Ergebnis so, dass es auch ohne mich läuft.</p><p>Beim Bauen nutze ich KI-Werkzeuge wie Lovable und Claude. Was gebaut wird, plane ich selbst. Ich teste es, suche Fehler und verbessere es im laufenden Betrieb.</p></div></div></section>
+<footer class="band end" id="kontakt"><div class="in"><h2>Kontakt</h2><p><a href="mailto:jona@fels-coach.de">jona@fels-coach.de</a></p><p><a href="https://de.linkedin.com/in/jona-fels-coach" style="font-size:17px">LinkedIn</a></p><p style="font-size:15px"><a href="https://fels-coach.de/impressum" style="font:inherit">Impressum</a> &nbsp; <a href="https://fels-coach.de/datenschutz" style="font:inherit">Datenschutz</a></p></div></footer>
+</body></html>
